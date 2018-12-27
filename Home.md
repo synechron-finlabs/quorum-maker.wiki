@@ -5,7 +5,7 @@ Synechron's Quorum Maker is a tool that allows users to create and manage Quorum
 - run with docker-compose (Raft consensus/Quorum 2.2.0) for easy use in development environments; or,
 - nodes to be distributed on separate Linux boxes or cloud instances for a production environment (Raft consensus/Quorum 2.2.0)
 
-![Quorum Maker 2](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/QM2.png)
+![Quorum Maker 2](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/QM2.png)
 
 ## Quorum Maker provides the following benefits:
 
@@ -22,13 +22,13 @@ Quorum Maker v2.6.1 is an upgrade on v1.0 released by Synechron in October 2017.
 
 | Features | V 1.0 | V 2.6.1 |
 | ------ | ------ |-----|
-| Create Network | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
-|Join Network | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available")  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
-|Attach to existing Quorum Node	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
-|Quick Setup with Docker	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
-|Quick network with Docker Compose	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
-|Wizard Based Setup	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
-|Non Interactive Setup  	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+| Create Network | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Join Network | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available")  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
+|Attach to existing Quorum Node	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
+|Quick Setup with Docker	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Quick network with Docker Compose	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Wizard Based Setup	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Non Interactive Setup  	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
 |Quorum Chain Consensus	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") |
 |Raft Consensus	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
 |Istanbul PBFT Consensus	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![WIP](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/wip.png "Work In Progress") |
