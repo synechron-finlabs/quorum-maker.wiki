@@ -1,5 +1,3 @@
-# Quorum Maker V2.6.1
-
 Synechron's Quorum Maker is a tool that allows users to create and manage Quorum network. Manually editing configuration files and creating nodes is a slow and error-prone process. Quorum Maker can create any number of nodes of various configurations dynamically with reduced user input. This provides a wizard-like interface with a series of questions to guide the user when creating nodes. Quorum Maker can create nodes to:
 
 - run with docker-compose (Raft consensus/Quorum 2.2.0) for easy use in development environments; or,
