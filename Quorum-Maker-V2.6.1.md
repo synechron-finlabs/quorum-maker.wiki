@@ -213,7 +213,11 @@ If you do not wish Quorum Maker to deploy a public contract but still want to us
 
 ### Tessera Support
 
-Quorum Maker has added support for Tessera from V2.6. The nodes are by default created with Constellation, but a migration utility is autocreated according the node configuration. After creating the node, please open a terminal to the Docker node, and run the `migrate_to_tessera.sh` script.
+Unless specified, Quourm Maker creates node with Constellation. If you like to setup node with Tessera by default, run `./setup.sh --tessera` or `./setup.sh -t`. 
+
+If you would like to switch to Tessera after creating node, you can run a migration utility that is autocreated according the node configuration. After creating the node, you can open a terminal to the Docker node anytime, and run the `migrate_to_tessera.sh` script.
+
+> Note: Currently once you switch to Tessera, you can not switch back to Constellation
 
 Eg.
 
@@ -569,7 +573,7 @@ Also any docker container can be sent to background by hitting `Ctrl` + `P` + `Q
 
 Change log V2.6.1
 1. Added flag to expose ports automatically in Dev/Test Network setup
-1. Added flag to create nodes in Tessera by default in Dev/Test Network setup
+1. Added flag to create nodes in Tessera by default
 1. Fix typo on Enabled API (nethh => net,shh)
 
 Change log V2.6
