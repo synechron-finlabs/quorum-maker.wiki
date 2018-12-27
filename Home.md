@@ -5,7 +5,7 @@ Synechron's Quorum Maker is a tool that allows users to create and manage Quorum
 - run with docker-compose (Raft consensus/Quorum 2.2.0) for easy use in development environments; or,
 - nodes to be distributed on separate Linux boxes or cloud instances for a production environment (Raft consensus/Quorum 2.2.0)
 
-![Quorum Maker 2](img/QM2.png)
+![Quorum Maker 2](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/QM2.png)
 
 ## Quorum Maker provides the following benefits:
 
@@ -22,32 +22,32 @@ Quorum Maker v2.6.1 is an upgrade on v1.0 released by Synechron in October 2017.
 
 | Features | V 1.0 | V 2.6.1 |
 | ------ | ------ |-----|
-| Create Network | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Join Network | ![No](img/cross.png "Not Available")  | ![Yes](img/tick.png "Available")|
-|Attach to existing Quorum Node	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available")|
-|Quick Setup with Docker	 	  | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Quick network with Docker Compose	 	  | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Wizard Based Setup	 	  | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Non Interactive Setup  	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Quorum Chain Consensus	 	  | ![Yes](img/tick.png "Available") | ![No](img/cross.png "Not Available") |
-|Raft Consensus	 	  | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Istanbul PBFT Consensus	 	  | ![No](img/cross.png "Not Available") | ![WIP](img/wip.png "Work In Progress") |
-|Tessera Support 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Network Map Service  	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Node Monitoring	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Web UI	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Block Explorer	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Transaction Explorer	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Smart Contract Deployer	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Smart Contract Explorer	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Transaction Parameters View	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Auto ABI upload for Truffle Deployments | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Email Notification	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Online Logs View	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Ethereum Account Management      | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Restful API	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
-|Multi Operating System Support	 	  | ![Yes](img/tick.png "Available") | ![Yes](img/tick.png "Available") |
-|Mobile Device Support	 	  | ![No](img/cross.png "Not Available") | ![Yes](img/tick.png "Available") |
+| Create Network | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Join Network | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available")  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
+|Attach to existing Quorum Node	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
+|Quick Setup with Docker	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Quick network with Docker Compose	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Wizard Based Setup	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Non Interactive Setup  	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Quorum Chain Consensus	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") |
+|Raft Consensus	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Istanbul PBFT Consensus	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![WIP](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/wip.png "Work In Progress") |
+|Tessera Support 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Network Map Service  	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Node Monitoring	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Web UI	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Block Explorer	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Transaction Explorer	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Smart Contract Deployer	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Smart Contract Explorer	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Transaction Parameters View	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Auto ABI upload for Truffle Deployments | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Email Notification	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Online Logs View	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Ethereum Account Management      | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Restful API	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Multi Operating System Support	 	  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
+|Mobile Device Support	 	  | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
 
 ## Quickstart
 
@@ -67,7 +67,7 @@ Quorum Maker allows to quickly spin up a Quorum network for development or test 
 
 Once the repository is successfully cloned, change to the Quorum Maker directory by `$ cd quorum-maker` and run `$ ./setup.sh` script. Choose the option `4` to Setup Development/Test Network. This will ask you to provide a project name and number of nodes to be created. You can either leave to the default values or enter your choice.
 
-![Screenshot 7](img/screenshot7.png)
+![Screenshot 7](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot7.png)
 
 A series of commands will be executed and you can see that a new directory with the name of the project your entered get created. This directory contains a `docker-compose.yml` and as many directories as the number of nodes you asked to create.
 
@@ -77,7 +77,7 @@ A series of commands will be executed and you can see that a new directory with 
 
 After the project is created, change to the directory just created and run `$ docker-compose up` to bring up the network. You will see each node coming up and node managers for each node getting started. Once the activities stop, you will have a fully functioning Quorum Network running.
 
-![Screenshot 8](img/screenshot8.png)
+![Screenshot 8](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot8.png)
 
 > Note:
 By default Quorum Maker creates bridge network with `subnet: 10.50.0.0/16` and `gateway: 10.50.0.1`. If you would like to run multiple Quorum Network on same machine, change this setting on the generated `docker-compose`.
@@ -92,7 +92,7 @@ Each node created gets it own IP address starting with `10.50.0.2`. Following ar
 
 You can now connect to the Quorum Maker UI for each node from a web browser by pointing to `http://10.50.0.2:22004`, `http://10.50.0.3:22004` etc.
 
-![Screenshot 9](img/screenshot9.png)
+![Screenshot 9](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot9.png)
 
 > Note: By default, Quorum Maker doesn't expose ports to the host due to possible conflicts, when running Development/Test Network. You can pass `-e` or `--expose` flags to `./setup.sh` to expose docker ports automatically. See [Non Interactive Setup](#non-interactive-setup) for more details.
 
@@ -124,7 +124,7 @@ After the required docker images are downloaded, Quorum Maker will present with 
 
 This completes the creator node startup procedure. Quorum Maker collects the user provided parameters in order to generate geth and constellation inside the docker container. It also starts the NodeManager service.  and creates a directory with the node name provided. This directory has the script to start the node and other files required. You can stop the node any time using `Ctrl + C`, and restart by running `./start.sh` from the node directory (Eg. `Org1`).
 
-![Screenshot 1](img/screenshot1.png)
+![Screenshot 1](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot1.png)
 
 ### Joining a Network
 
@@ -156,7 +156,7 @@ After the required docker images are downloaded, Quorum Maker will present users
 `Please enter Raft Port of this node[Default:24003]:`  
 `Please enter Node Manager Port of this node[Default:24004]:`
 
-![Screenshot 2](img/screenshot2.png)
+![Screenshot 2](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot2.png)
 
 At this point, a directory with the node name is created and most of the files are created. To join the existing network, the active node requires the Genesis file specific to the network. Quorum Maker will contact the node chose in the wizard and request permission to join and receive the Genesis file. An administrator of that node will get notifications on UI and e-mail for the join request and needs to approve it.
 
@@ -167,7 +167,7 @@ At this point, a directory with the node name is created and most of the files a
 -	Once a join request has been sent by a node willing to join a network to one of the existing network participants, this node has the option to approve/reject this join request
 -	If the join request is accepted, the main node's constellation port, genesis file and network ID is returned to the joiner. If the join request is rejected, the joiner's setup script exits
 
-![Screenshot 3](img/screenshot3.png)
+![Screenshot 3](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot3.png)
 
 ## Attaching Quorum Maker to existing Quorum node
 
@@ -203,7 +203,7 @@ After the required docker images are downloaded, Quorum Maker will present with 
 
 > Note: Currently Quorum Maker assumes empty password for defualt (coinbase) account of exising Quorum Node. In a futre release Quorum Maker will support non empty passwords. 
 
-![Screenshot 13](img/screenshot13.png)
+![Screenshot 13](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot13.png)
 
 ### Active Attachment
 
@@ -249,7 +249,7 @@ Quorum Maker attached to an existing node can even approve join requests. To ena
 
 After you **SUBMIT** changes, please restart Quorum Maker Node to make the changes effect. 
 
-![Screenshot 21](img/screenshot21.png)
+![Screenshot 21](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot21.png)
 
 ## Non Interactive Setup
 
@@ -368,30 +368,30 @@ Quorum Maker provides a web interface to monitor the network. You can explore th
 
 Administrators can view geth and constellation logs from Quorum Maker.
 
-![Screenshot 4](img/screenshot4.png)
+![Screenshot 4](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot4.png)
 
 Click on the node name of the table to view node details. You can also update the node name and role of your own node. Node name and Role are useful in a large network to identify the peers before sending transactions. Refer to the Quorum Maker API below to access node details using restful clients.
 
-![Screenshot 6](img/screenshot6.png)
+![Screenshot 6](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot6.png)
 
 
 ### Blockchain Explorer
 
 The Blockchain Explorer on Quorum Maker is customized for Quorum. You can click on the big block number button, and the blockchain explorer will be displayed. From here you can scroll through blocks, search by any content or expand to view more details. Transactions for the selected block is displayed on the right side and all the transactions belong to the block is highlighted in yellow. You can expand each transaction and view more details. Quorum has 3 types of transactions; public, private and Hash Only. Public transactions can be seen by every node on the network and is marked with a blue color <span style="color:blue">Public</span> label. Private transactions are available to your node to view and marked with a green color <span style="color:green">Private</span> label. Either you were a sender or recipient to these transactions. You can only the see the hash of the transactions to those you were not a party to. These are marked with a red color <span style="color:red">Hash Only</span> label. 
 
-![Screenshot 10](img/screenshot10.png)
+![Screenshot 10](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot10.png)
 
 ### Transaction Parameters View
 
 Quorum Maker can decode the sendTransaction parameters and displayed in human readable format. This is can aid both developers and node administrators get more visual details of the transactions in the network.
 
-![Screenshot 17](img/screenshot17.png)
+![Screenshot 17](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot17.png)
 
 To view the transaction parameters, select the transaction from the Transaction Explorer and scroll down to the end. Signature of the function and the decoded values in a table format will be displayed. You can mouse over to view any values truncated due to display real estate limitations.
 
 To decode the values, Quoroum Maker requires ABI file of the Smart Contract. All contracts deployed through Quorum Maker has ABI available and the values will be decoded automatically. You can upload/attach the ABI file of the Smart Contract you deployed externally from the Smart Contract Explorer.
 
-![Screenshot 18](img/screenshot18.png)
+![Screenshot 18](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot18.png)
 
 > Note: Currently Quorum Maker supports ABI files generated by Truffle, solc compiler and solc Node.JS version.
 
@@ -409,17 +409,17 @@ Smart contracts can be deployed from Quorum Maker. Users can choose solidity fil
 
 All the deployed contracts are easily accessible from the UI in the format contractAddress_contractName and contain the corresponding ABI, Bytecode and JSON
 
-![Screenshot 5](img/screenshot5.png)
+![Screenshot 5](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot5.png)
 
 ### Contract Explorer
 
 The Contract Explorer in Quorum Maker can view all the smart contracts deployed in the blockchain network. The Contract Explorer displays both public and private Smart Contracts. You can also view the details of them and attach ABI of those missing.
 
-![Screenshot 14](img/screenshot14.png)
+![Screenshot 14](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot14.png)
 
 The orange button on the top-right side of dashboard shows the total number contracts deployed on the blockchain. Click on this button to view the Contract Explorer. It also displays the ABI files available. All contracts deployed through Quorum Maker has ABI available already. If you are deploying through an external tool like Truffle, you can attach the ABI of the contract, so that transaction details of the contract can be viewed.
 
-![Screenshot 16](img/screenshot16.png)
+![Screenshot 16](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot16.png)
 
 Contract Explorer works hand-in-hand with Block and Transaction Explorer. Please read sections on Transaction Explorer for more details.
 
@@ -427,7 +427,7 @@ Contract Explorer works hand-in-hand with Block and Transaction Explorer. Please
 
 You can view both Geth and Constellation logs from the Quorum Maker UI. In any event of failure, quick access to logs are important. Combined with E-Mail notification feature, administrators can even check the logs from a mobile device and spot errors. Quorum Maker also rotates the logs to keep the file size minimal.
 
-![Screenshot 11](img/screenshot11.png)
+![Screenshot 11](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot11.png)
 
 ### Monitoring and Email Notification
 
@@ -439,7 +439,7 @@ You can view both Geth and Constellation logs from the Quorum Maker UI. In any e
     - Password
     - Recipient E-Mail list (Comma separated)
 
-![Screenshot 12](img/screenshot12.png) 
+![Screenshot 12](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot12.png) 
 
 1. Quorum Maker an also notify a request for join from another node. This lets node administrators not be online all the time to approve/reject a request.
 
@@ -531,7 +531,7 @@ For full support for running on Windows/Mac, Quorum Maker provides Vagrant box.
 
 Quorum Maker provides a responsive Web UI that can be viewed from smaller Mobile devices as well. We belive that having been able to monitor the network, view transactions and logs, approve/reject request from a mobile device will be a tremendous help for network administrators. Clubbed these with E-Mail notification feature of Quorum Maker, Support team can be available 24x7.
 
-![Screenshot 19](img/screenshot19.png) ![](img/gap.png) ![Screenshot 20](img/screenshot20.png)
+![Screenshot 19](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot19.png) ![](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/gap.png) ![Screenshot 20](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/screenshot20.png)
 
 > Note: Quorum Maker assumes user authentication and authorization will be handled by existing organizational security tools. A future release will support SSL and HTTPS.
 
