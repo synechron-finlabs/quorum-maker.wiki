@@ -1,7 +1,7 @@
 Synechron's Quorum Maker is a tool that allows users to create and manage Quorum network. Manually editing configuration files and creating nodes is a slow and error-prone process. Quorum Maker can create any number of nodes of various configurations dynamically with reduced user input. This provides a wizard-like interface with a series of questions to guide the user when creating nodes. Quorum Maker can create nodes to:
 
-- run with docker-compose (Raft consensus/Quorum 2.2.0) for easy use in development environments; or,
-- nodes to be distributed on separate Linux boxes or cloud instances for a production environment (Raft consensus/Quorum 2.2.0)
+- run with docker-compose (Raft consensus/Quorum 2.2.1) for easy use in development environments; or,
+- nodes to be distributed on separate Linux boxes or cloud instances for a production environment (Raft consensus/Quorum 2.2.1)
 
 ![Quorum Maker 2](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/QM2.png)
 
@@ -18,7 +18,7 @@ Synechron's Quorum Maker is a tool that allows users to create and manage Quorum
 
 Quorum Maker v2.6.1 is an upgrade on v1.0 released by Synechron in October 2017. This upgrade, and future expected upgrades, aim to support application developers in the pursuit of production readiness for the growing number of applications built on top of the Quorum platform.
 
-| Features | V 1.0 | V 2.6.1 |
+| Features | V 1.0 | V 2.6.2 |
 | ------ | ------ |-----|
 | Create Network | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available") |
 |Join Network | ![No](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/cross.png "Not Available")  | ![Yes](https://github.com/synechron-finlabs/quorum-maker/blob/master/img/tick.png "Available")|
@@ -278,15 +278,16 @@ For create command:
   --nm                    Node Manager port of this node
   --ws                    Web Socket port of this node
   -d                      Start in detached mode (Optional)
+  -t, --tessera           Use Tessera for privacy (Optional)
 ```
 
 E.g. 
 
-`./setup.sh create -n master --ip 10.0.2.15 -r 22000 -w 22001 -c 22002 --raft 22003 --nm 22004 --ws 22005 -d` 
+`./setup.sh create -n master --ip 10.0.2.15 -r 22000 -w 22001 -c 22002 --raft 22003 --nm 22004 --ws 22005 -d -t` 
 
 OR 
 
-`./setup.sh create --name master --ip 10.0.2.15 --rpc 22000 --whisper 22001 --constellation 22002 --raft 22003 --nm 22004 --ws 22005`
+`./setup.sh create --name master --ip 10.0.2.15 --rpc 22000 --whisper 22001 --constellation 22002 --raft 22003 --nm 22004 --ws 22005 --tessera`
 
 ### Join Node
 
@@ -306,15 +307,16 @@ For join command:
   --nm                    Node Manager port of this node
   --ws                    Web Socket port of this node
   -d                      Start in detached mode (Optional)
+  -t, --tessera           Use Tessera for privacy (Optional)
 ```
 
 E.g.
 
-`./setup.sh join -n slave1 --oip 10.0.2.15 --onm 22004 --tip 10.0.2.15 -r 23000 -w 23001 -c 23002 --raft 23003 --nm 23004 --ws 23005 -d`
+`./setup.sh join -n slave1 --oip 10.0.2.15 --onm 22004 --tip 10.0.2.15 -r 23000 -w 23001 -c 23002 --raft 23003 --nm 23004 --ws 23005 -d -t`
 
 OR 
 
-`./setup.sh join -n slave1 --oip 10.0.2.15 --onm 22004 --tip 10.0.2.15 --rpc 23000 --whisper 23001 --constellation 23002 --raft 23003 --nm 23004 --ws 23005`
+`./setup.sh join -n slave1 --oip 10.0.2.15 --onm 22004 --tip 10.0.2.15 --rpc 23000 --whisper 23001 --constellation 23002 --raft 23003 --nm 23004 --ws 23005 --tessera`
 
 ### Attach Node
 
